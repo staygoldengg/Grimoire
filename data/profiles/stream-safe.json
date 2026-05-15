@@ -1,0 +1,25 @@
+{
+  "id": "stream-safe",
+  "name": "Stream Safe",
+  "description": "Preserves OBS-class tooling while reducing other overhead and retaining audio visibility.",
+  "includedCommandIds": [
+    "power.set_high_performance",
+    "dns.clear_cache",
+    "process.stop_discord_update",
+    "overlay.stop_xbox_game_bar",
+    "streaming.read_obs_process",
+    "audio.read_default_endpoint",
+    "launch.verify_brawlhalla_path",
+    "diagnostics.read_system_summary"
+  ],
+  "excludedCommandIds": [
+    "process.stop_obs64"
+  ],
+  "autoLaunch": false,
+  "autoRollback": true,
+  "riskCeiling": "moderate",
+  "adminRequired": false,
+  "launchMode": "steam",
+  "monitoringEnabled": true,
+  "notificationMode": "verbose"
+}

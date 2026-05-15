@@ -1,0 +1,21 @@
+{
+  "id": "network-purge",
+  "name": "Network Purge",
+  "description": "Network cleanliness preset focused on adapter inspection, DNS hygiene, and read-only packet state checks.",
+  "includedCommandIds": [
+    "dns.clear_cache",
+    "network.flush_arp_cache",
+    "network.read_tcp_summary",
+    "adapter.read_bindings",
+    "adapter.read_offload_global_settings",
+    "diagnostics.read_network_summary"
+  ],
+  "excludedCommandIds": [],
+  "autoLaunch": false,
+  "autoRollback": false,
+  "riskCeiling": "safe",
+  "adminRequired": false,
+  "launchMode": "none",
+  "monitoringEnabled": true,
+  "notificationMode": "standard"
+}

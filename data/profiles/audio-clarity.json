@@ -1,0 +1,21 @@
+{
+  "id": "audio-clarity",
+  "name": "Audio Clarity",
+  "description": "Checks audio endpoint state, services, and stream safety while leaving game behavior untouched.",
+  "includedCommandIds": [
+    "audio.read_default_endpoint",
+    "audio.read_playback_devices",
+    "audio.read_recording_devices",
+    "services.inspect_audiosrv",
+    "services.inspect_audioendpointbuilder",
+    "diagnostics.read_system_summary"
+  ],
+  "excludedCommandIds": [],
+  "autoLaunch": false,
+  "autoRollback": false,
+  "riskCeiling": "safe",
+  "adminRequired": false,
+  "launchMode": "none",
+  "monitoringEnabled": false,
+  "notificationMode": "quiet"
+}

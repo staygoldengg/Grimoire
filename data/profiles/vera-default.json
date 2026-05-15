@@ -1,0 +1,24 @@
+{
+  "id": "vera-default",
+  "name": "Vera Default",
+  "description": "Balanced safe session setup focused on power behavior, clean launch hygiene, and reversible background cleanup.",
+  "includedCommandIds": [
+    "power.set_high_performance",
+    "dns.clear_cache",
+    "network.flush_arp_cache",
+    "cleanup.clear_user_temp",
+    "overlay.stop_xbox_game_bar",
+    "process.stop_discord",
+    "process.stop_onedrive",
+    "launch.verify_brawlhalla_path",
+    "diagnostics.read_system_summary"
+  ],
+  "excludedCommandIds": [],
+  "autoLaunch": false,
+  "autoRollback": true,
+  "riskCeiling": "moderate",
+  "adminRequired": false,
+  "launchMode": "steam",
+  "monitoringEnabled": true,
+  "notificationMode": "standard"
+}

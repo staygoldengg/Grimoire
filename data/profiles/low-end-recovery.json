@@ -1,0 +1,24 @@
+{
+  "id": "low-end-recovery",
+  "name": "Low-End Recovery",
+  "description": "Prioritizes reducing background pressure on weaker systems without leaning on speculative tweaks.",
+  "includedCommandIds": [
+    "power.set_high_performance",
+    "cleanup.clear_user_temp",
+    "cleanup.clear_prefetch_listing",
+    "process.stop_discord",
+    "process.stop_chrome",
+    "process.stop_edge",
+    "services.stop_sysmain",
+    "services.stop_wsearch",
+    "diagnostics.read_system_summary"
+  ],
+  "excludedCommandIds": [],
+  "autoLaunch": false,
+  "autoRollback": true,
+  "riskCeiling": "moderate",
+  "adminRequired": true,
+  "launchMode": "steam",
+  "monitoringEnabled": true,
+  "notificationMode": "standard"
+}

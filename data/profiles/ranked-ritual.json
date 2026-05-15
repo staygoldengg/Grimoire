@@ -1,0 +1,29 @@
+{
+  "id": "ranked-ritual",
+  "name": "Ranked Ritual",
+  "description": "Competitive session prep with broader background reduction, launch checks, and rollback capture.",
+  "includedCommandIds": [
+    "power.set_high_performance",
+    "dns.clear_cache",
+    "network.flush_arp_cache",
+    "cleanup.clear_user_temp",
+    "cleanup.clear_directx_shader_cache",
+    "process.stop_discord",
+    "process.stop_steamwebhelper",
+    "process.stop_chrome",
+    "services.stop_sysmain",
+    "services.stop_wsearch",
+    "overlay.stop_xbox_game_bar",
+    "launch.verify_brawlhalla_path",
+    "launch.verify_steam",
+    "diagnostics.read_system_summary"
+  ],
+  "excludedCommandIds": [],
+  "autoLaunch": true,
+  "autoRollback": true,
+  "riskCeiling": "advanced",
+  "adminRequired": true,
+  "launchMode": "steam",
+  "monitoringEnabled": true,
+  "notificationMode": "verbose"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "power.set_high_performance",
+    "name": "Set High Performance Plan",
+    "category": "power",
+    "risk": "safe",
+    "requiresAdmin": true,
+    "reversible": true,
+    "rollbackType": "power_scheme",
+    "command": "powercfg /setactive SCHEME_MIN"
+  },
+  {
+    "id": "dns.clear_cache",
+    "name": "Clear DNS Cache",
+    "category": "dns",
+    "risk": "safe",
+    "requiresAdmin": false,
+    "reversible": false,
+    "rollbackType": "none",
+    "command": "Clear-DnsClientCache"
+  },
+  {
+    "id": "process.stop_discord",
+    "name": "Stop Discord",
+    "category": "process",
+    "risk": "moderate",
+    "requiresAdmin": false,
+    "reversible": false,
+    "rollbackType": "process_restart_hint",
+    "command": "Stop-Process -Name Discord -Force -ErrorAction SilentlyContinue"
+  }
+]

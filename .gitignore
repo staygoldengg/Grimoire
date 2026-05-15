@@ -1,0 +1,47 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-lock.yaml
+
+# Rust/Cargo
+target/
+Cargo.lock
+**/*.rs.bk
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.iml
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Tauri
+src-tauri/target/
+.cargo/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+.tmp/
+*.tmp

@@ -1,0 +1,39 @@
+{
+  "id": "daily-fps-brawlhalla",
+  "name": "Daily FPS Brawlhalla",
+  "description": "Lower-impact daily preset for smoother Brawlhalla sessions. Keeps browser and Steam helper running while applying safe network, power, and background cleanup tweaks.",
+  "includedCommandIds": [
+    "power.set_high_performance",
+    "dns.clear_cache",
+    "network.flush_arp_cache",
+    "cleanup.clear_user_temp",
+    "overlay.stop_xbox_game_bar",
+    "process.stop_discord",
+    "process.stop_discord_update",
+    "process.stop_teams",
+    "process.stop_onedrive",
+    "process.stop_spotify",
+    "process.stop_widgets",
+    "process.stop_phoneexperiencehost",
+    "launch.verify_steam",
+    "launch.verify_brawlhalla_path",
+    "audio.read_default_endpoint",
+    "diagnostics.read_system_summary",
+    "diagnostics.read_network_summary"
+  ],
+  "excludedCommandIds": [
+    "process.stop_chrome",
+    "process.stop_edge",
+    "process.stop_firefox",
+    "process.stop_steamwebhelper",
+    "services.stop_sysmain",
+    "services.stop_wsearch"
+  ],
+  "autoLaunch": false,
+  "autoRollback": true,
+  "riskCeiling": "moderate",
+  "adminRequired": false,
+  "launchMode": "steam",
+  "monitoringEnabled": true,
+  "notificationMode": "standard"
+}

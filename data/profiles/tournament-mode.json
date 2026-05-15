@@ -1,0 +1,24 @@
+{
+  "id": "tournament-mode",
+  "name": "Tournament Mode",
+  "description": "Consistency-focused preset that favors distraction reduction and stable launch flow over aggressive experiments.",
+  "includedCommandIds": [
+    "power.set_high_performance",
+    "network.flush_arp_cache",
+    "dns.clear_cache",
+    "process.stop_discord",
+    "process.stop_teams",
+    "overlay.stop_xbox_game_bar",
+    "audio.read_default_endpoint",
+    "launch.verify_brawlhalla_path",
+    "diagnostics.read_system_summary"
+  ],
+  "excludedCommandIds": [],
+  "autoLaunch": false,
+  "autoRollback": true,
+  "riskCeiling": "moderate",
+  "adminRequired": false,
+  "launchMode": "steam",
+  "monitoringEnabled": true,
+  "notificationMode": "standard"
+}
